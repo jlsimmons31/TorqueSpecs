@@ -346,6 +346,116 @@
               "notes": "11 Nm, M6, critical for valve train",
               "tags": ["engine", "valve train", "critical"],
               "isFavorite": false
+            },
+            {
+              "id": "K1L2M3N4-O5P6-7Q8R-9S0T-1U2V3W4X5Y6Z",
+              "description": "Oil pump screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["engine", "oil system"],
+              "isFavorite": false
+            },
+            {
+              "id": "L2M3N4O5-P6Q7-8R9S-0T1U-2V3W4X5Y6Z7A",
+              "description": "Oil pan/sump screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["engine", "oil system"],
+              "isFavorite": false
+            },
+            {
+              "id": "M3N4O5P6-Q7R8-9S0T-1U2V-3W4X5Y6Z7A8B",
+              "description": "Coolant pump screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["cooling"],
+              "isFavorite": false
+            },
+            {
+              "id": "N4O5P6Q7-R8S9-0T1U-2V3W-4X5Y6Z7A8B9C",
+              "description": "Neutral switch",
+              "torqueValue": 18,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "25 Nm, M14",
+              "tags": ["electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "O5P6Q7R8-S9T0-1U2V-3W4X-5Y6Z7A8B9C0D",
+              "description": "Oil pressure switch",
+              "torqueValue": 11,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "15 Nm, M8",
+              "tags": ["oil system"],
+              "isFavorite": false
+            },
+            {
+              "id": "P6Q7R8S9-T0U1-2V3W-4X5Y-6Z7A8B9C0D1E",
+              "description": "Camshaft chain guide screws",
+              "torqueValue": 15,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "20 Nm, M8, timing chain related",
+              "tags": ["engine", "timing"],
+              "isFavorite": false
+            },
+            {
+              "id": "Q7R8S9T0-U1V2-3W4X-5Y6Z-7A8B9C0D1E2F",
+              "description": "Balancer shaft screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "R8S9T0U1-V2W3-4X5Y-6Z7A-8B9C0D1E2F3G",
+              "description": "Balancer shaft gear",
+              "torqueValue": 15,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 648",
+              "sequence": null,
+              "notes": "20 Nm, M8",
+              "tags": ["engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "S9T0U1V2-W3X4-5Y6Z-7A8B-9C0D1E2F3G4H",
+              "description": "Bearing bracket screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "T0U1V2W3-X4Y5-6Z7A-8B9C-0D1E2F3G4H5I",
+              "description": "Flywheel/starter drive screws",
+              "torqueValue": 11,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "15 Nm, M8",
+              "tags": ["engine", "electrical"],
+              "isFavorite": false
             }
           ]
         },
@@ -394,6 +504,36 @@
               "sequence": null,
               "notes": "M25x1.5 nut, check chain tension after tightening",
               "tags": ["wheels", "critical"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "Z9Y8X7W6-V5U4-T3S2-R1Q0-P9O8N7M6L5K4",
+          "name": "Drivetrain",
+          "category": "Drivetrain",
+          "icon": "gearshift.layout.sixspeed",
+          "specs": [
+            {
+              "id": "Y8X7W6V5-U4T3-S2R1-Q0P9-O8N7M6L5K4J3",
+              "description": "Rear sprocket bolts",
+              "torqueValue": 74,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "100 Nm, M10x1.5, critical",
+              "tags": ["drivetrain", "critical"],
+              "isFavorite": true
+            },
+            {
+              "id": "X7W6V5U4-T3S2-R1Q0-P9O8-N7M6L5K4J3I2",
+              "description": "Sprocket positioning nut",
+              "torqueValue": 11,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "15 Nm, M8",
+              "tags": ["drivetrain"],
               "isFavorite": false
             }
           ]
