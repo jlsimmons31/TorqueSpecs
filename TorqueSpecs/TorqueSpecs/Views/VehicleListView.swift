@@ -107,11 +107,36 @@ struct VehicleRow: View {
 
     var body: some View {
         HStack(spacing: 16) {
-            // Favorite indicator
-            if vehicle.isFavorite {
-                Image(systemName: AppConstants.Icons.favorite)
-                    .foregroundColor(AppConstants.Colors.favoriteYellow)
-                    .font(.title3)
+            // Vehicle image
+            if let imageURLString = vehicle.imageURL, let imageURL = URL(string: imageURLString) {
+                AsyncImage(url: imageURL) { phase in
+                    switch phase {
+                    case .empty:
+                        ProgressView()
+                            .frame(width: 80, height: 60)
+                    case .success(let image):
+                        image
+                            .resizable()
+                            .aspectRatio(contentMode: .fill)
+                            .frame(width: 80, height: 60)
+                            .clipShape(RoundedRectangle(cornerRadius: 8))
+                    case .failure:
+                        Image(systemName: "car.fill")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 80, height: 60)
+                            .foregroundColor(.gray)
+                    @unknown default:
+                        EmptyView()
+                    }
+                }
+            } else {
+                // Fallback icon if no image URL
+                Image(systemName: "car.fill")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 60, height: 60)
+                    .foregroundColor(.gray.opacity(0.3))
             }
 
             VStack(alignment: .leading, spacing: 4) {

@@ -13,17 +13,21 @@ struct Vehicle: Identifiable, Codable {
     var make: String
     var model: String
     var year: Int
+    var color: String?
     var nickname: String?
+    var imageURL: String?
     var isFavorite: Bool
     var lastAccessed: Date?
     var components: [Component]
 
-    init(id: UUID = UUID(), make: String, model: String, year: Int, nickname: String? = nil, isFavorite: Bool = false, lastAccessed: Date? = nil, components: [Component] = []) {
+    init(id: UUID = UUID(), make: String, model: String, year: Int, color: String? = nil, nickname: String? = nil, imageURL: String? = nil, isFavorite: Bool = false, lastAccessed: Date? = nil, components: [Component] = []) {
         self.id = id
         self.make = make
         self.model = model
         self.year = year
+        self.color = color
         self.nickname = nickname
+        self.imageURL = imageURL
         self.isFavorite = isFavorite
         self.lastAccessed = lastAccessed
         self.components = components
