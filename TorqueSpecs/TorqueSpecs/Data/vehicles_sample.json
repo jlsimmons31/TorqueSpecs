@@ -238,7 +238,7 @@
               "isFavorite": false
             },
             {
-              "id": "A1B2C3D4-E5F6-7G8H-9I0J-1K2L3M4N5O6P",
+              "id": "1EB08767-3E87-4ACD-83C2-17521EC72318",
               "description": "Ignition cover screws",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -249,7 +249,7 @@
               "isFavorite": false
             },
             {
-              "id": "B2C3D4E5-F6G7-8H9I-0J1K-2L3M4N5O6P7Q",
+              "id": "ECD316C2-9392-432A-94B6-9E7AEFA3CDC5",
               "description": "Ignition cover generator screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -260,7 +260,7 @@
               "isFavorite": false
             },
             {
-              "id": "C3D4E5F6-G7H8-9I0J-1K2L-3M4N5O6P7Q8R",
+              "id": "9ED9CB43-4A51-42A5-A4F6-4B127BFB015A",
               "description": "Timing chain tensioner screw",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -271,7 +271,7 @@
               "isFavorite": false
             },
             {
-              "id": "D4E5F6G7-H8I9-0J1K-2L3M-4N5O6P7Q8R9S",
+              "id": "B175B090-1D69-4E7C-8560-29DCC89B4767",
               "description": "Cylinder head cover",
               "torqueValue": 8,
               "unit": "ft-lb",
@@ -282,7 +282,7 @@
               "isFavorite": false
             },
             {
-              "id": "E5F6G7H8-I9J0-1K2L-3M4N-5O6P7Q8R9S0T",
+              "id": "2CD65CFF-E73E-4236-9E1E-C9B0B66266B0",
               "description": "Water pump drain plug",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -293,7 +293,7 @@
               "isFavorite": false
             },
             {
-              "id": "F6G7H8I9-J0K1-2L3M-4N5O-6P7Q8R9S0T1U",
+              "id": "0745D53A-3AFF-4F4B-99BD-9DF5D9B414D9",
               "description": "Clutch slave cylinder screws",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -304,7 +304,7 @@
               "isFavorite": false
             },
             {
-              "id": "G7H8I9J0-K1L2-3M4N-5O6P-7Q8R9S0T1U2V",
+              "id": "C132F838-C665-43BE-AE01-49B1C3C55668",
               "description": "Clutch spring plate screws",
               "torqueValue": 9,
               "unit": "ft-lb",
@@ -315,7 +315,7 @@
               "isFavorite": false
             },
             {
-              "id": "H8I9J0K1-L2M3-4N5O-6P7Q-8R9S0T1U2V3W",
+              "id": "1CA167BA-56BF-451B-8437-1FD4C78E4E06",
               "description": "Starter motor screws",
               "torqueValue": 11,
               "unit": "ft-lb",
@@ -326,7 +326,7 @@
               "isFavorite": false
             },
             {
-              "id": "I9J0K1L2-M3N4-5O6P-7Q8R-9S0T1U2V3W4X",
+              "id": "A6828EC6-A81B-4E29-B250-9E87A0293BB1",
               "description": "Engine case screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -337,7 +337,7 @@
               "isFavorite": false
             },
             {
-              "id": "J0K1L2M3-N4O5-6P7Q-8R9S-0T1U2V3W4X5Y",
+              "id": "5C5C6FEC-5D74-4AF3-A93C-DC7613E32A6C",
               "description": "Camshaft bearing bridge screws",
               "torqueValue": 8,
               "unit": "ft-lb",
@@ -348,7 +348,7 @@
               "isFavorite": false
             },
             {
-              "id": "K1L2M3N4-O5P6-7Q8R-9S0T-1U2V3W4X5Y6Z",
+              "id": "D9366FC2-F0CD-4231-B98E-DAB0BF123185",
               "description": "Oil pump screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -359,7 +359,7 @@
               "isFavorite": false
             },
             {
-              "id": "L2M3N4O5-P6Q7-8R9S-0T1U-2V3W4X5Y6Z7A",
+              "id": "C89C14C8-1938-4796-BD0A-4E7BB3275A7D",
               "description": "Oil pan/sump screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -370,7 +370,7 @@
               "isFavorite": false
             },
             {
-              "id": "M3N4O5P6-Q7R8-9S0T-1U2V-3W4X5Y6Z7A8B",
+              "id": "F082194D-F6D5-456C-928A-97D1CBF1484C",
               "description": "Coolant pump screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -381,7 +381,7 @@
               "isFavorite": false
             },
             {
-              "id": "N4O5P6Q7-R8S9-0T1U-2V3W-4X5Y6Z7A8B9C",
+              "id": "8E8BE84D-5A1B-4FAC-8639-26AE8B3BED01",
               "description": "Neutral switch",
               "torqueValue": 18,
               "unit": "ft-lb",
@@ -392,7 +392,7 @@
               "isFavorite": false
             },
             {
-              "id": "O5P6Q7R8-S9T0-1U2V-3W4X-5Y6Z7A8B9C0D",
+              "id": "9FF9CFA4-6D02-44C5-ABCD-0D8BFCC594E8",
               "description": "Oil pressure switch",
               "torqueValue": 11,
               "unit": "ft-lb",
@@ -403,7 +403,7 @@
               "isFavorite": false
             },
             {
-              "id": "P6Q7R8S9-T0U1-2V3W-4X5Y-6Z7A8B9C0D1E",
+              "id": "F2AE5B76-09C9-4DF5-BAD6-620FBB2AD87F",
               "description": "Camshaft chain guide screws",
               "torqueValue": 15,
               "unit": "ft-lb",
@@ -414,7 +414,7 @@
               "isFavorite": false
             },
             {
-              "id": "Q7R8S9T0-U1V2-3W4X-5Y6Z-7A8B9C0D1E2F",
+              "id": "3CD9E42E-3037-4EF2-9772-212AFC416114",
               "description": "Balancer shaft screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -425,7 +425,7 @@
               "isFavorite": false
             },
             {
-              "id": "R8S9T0U1-V2W3-4X5Y-6Z7A-8B9C0D1E2F3G",
+              "id": "4F902319-AA16-4529-8CC8-26DC5F9C6EB2",
               "description": "Balancer shaft gear",
               "torqueValue": 15,
               "unit": "ft-lb",
@@ -436,7 +436,7 @@
               "isFavorite": false
             },
             {
-              "id": "S9T0U1V2-W3X4-5Y6Z-7A8B-9C0D1E2F3G4H",
+              "id": "4094F940-2406-4D49-91C6-6E9C9D49A15E",
               "description": "Bearing bracket screws",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -447,7 +447,7 @@
               "isFavorite": false
             },
             {
-              "id": "T0U1V2W3-X4Y5-6Z7A-8B9C-0D1E2F3G4H5I",
+              "id": "E7FBD137-1C66-40F2-8070-65E7CFC84A2E",
               "description": "Flywheel/starter drive screws",
               "torqueValue": 11,
               "unit": "ft-lb",
@@ -509,13 +509,13 @@
           ]
         },
         {
-          "id": "Z9Y8X7W6-V5U4-T3S2-R1Q0-P9O8N7M6L5K4",
+          "id": "DDC3A285-7481-47AC-8731-35E2E8C6FBE3",
           "name": "Drivetrain",
           "category": "Drivetrain",
           "icon": "gearshift.layout.sixspeed",
           "specs": [
             {
-              "id": "Y8X7W6V5-U4T3-S2R1-Q0P9-O8N7M6L5K4J3",
+              "id": "4A0977B4-13CE-4FEF-B3BF-EC4D6DAE29E8",
               "description": "Rear sprocket bolts",
               "torqueValue": 74,
               "unit": "ft-lb",
@@ -526,7 +526,7 @@
               "isFavorite": true
             },
             {
-              "id": "X7W6V5U4-T3S2-R1Q0-P9O8-N7M6L5K4J3I2",
+              "id": "A1516E6D-2526-4ECD-BC71-673CBBA0220A",
               "description": "Sprocket positioning nut",
               "torqueValue": 11,
               "unit": "ft-lb",
@@ -588,7 +588,7 @@
               "isFavorite": true
             },
             {
-              "id": "D4E5F6G7-8H9I-0J1K-2L3M-4N5O6P7Q8R9S",
+              "id": "B27A2979-B6E7-4875-87E0-DA17A51246C9",
               "description": "Spark plugs",
               "torqueValue": 8,
               "unit": "ft-lb",
@@ -599,7 +599,7 @@
               "isFavorite": false
             },
             {
-              "id": "U1V2W3X4-Y5Z6-7A8B-9C0D-1E2F3G4H5I6J",
+              "id": "9FACA9DC-04FA-4A3A-A337-92A3C1F2F768",
               "description": "Cylinder head bolts",
               "torqueValue": 45,
               "unit": "ft-lb",
@@ -610,7 +610,7 @@
               "isFavorite": false
             },
             {
-              "id": "V2W3X4Y5-Z6A7-8B9C-0D1E-2F3G4H5I6J7K",
+              "id": "6E9EDC09-54BE-4A10-8946-45AF5298DF5E",
               "description": "Camshaft cap bolts",
               "torqueValue": 9,
               "unit": "ft-lb",
@@ -621,7 +621,7 @@
               "isFavorite": false
             },
             {
-              "id": "W3X4Y5Z6-A7B8-9C0D-1E2F-3G4H5I6J7K8L",
+              "id": "6E05D156-412E-4FA1-9320-4D3CC7672045",
               "description": "Clutch hub nut",
               "torqueValue": 94,
               "unit": "ft-lb",
@@ -632,7 +632,7 @@
               "isFavorite": false
             },
             {
-              "id": "X4Y5Z6A7-B8C9-0D1E-2F3G-4H5I6J7K8L9M",
+              "id": "DA3E00B1-284E-4463-B99F-6709BAA13B48",
               "description": "Clutch cover bolts",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -643,7 +643,7 @@
               "isFavorite": false
             },
             {
-              "id": "Y5Z6A7B8-C9D0-1E2F-3G4H-5I6J7K8L9M0N",
+              "id": "937CFBBC-542F-4DE7-BCA7-75AA4A076C8F",
               "description": "Clutch spring bolts",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -654,7 +654,7 @@
               "isFavorite": false
             },
             {
-              "id": "Z6A7B8C9-D0E1-2F3G-4H5I-6J7K8L9M0N1O",
+              "id": "1C46AFB3-3547-4137-A250-75DBA48214F2",
               "description": "Oil filter",
               "torqueValue": 13,
               "unit": "ft-lb",
@@ -665,7 +665,7 @@
               "isFavorite": true
             },
             {
-              "id": "A7B8C9D0-E1F2-3G4H-5I6J-7K8L9M0N1O2P",
+              "id": "A9F819FF-2825-41C6-9BC8-4E966DB8CB56",
               "description": "Generator cover bolts",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -676,7 +676,7 @@
               "isFavorite": false
             },
             {
-              "id": "B8C9D0E1-F2G3-4H5I-6J7K-8L9M0N1O2P3Q",
+              "id": "6E977CF8-2D8C-4694-9128-E5DBAC9F5450",
               "description": "Stator coil bolts",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -687,7 +687,7 @@
               "isFavorite": false
             },
             {
-              "id": "C9D0E1F2-G3H4-5I6J-7K8L-9M0N1O2P3Q4R",
+              "id": "1B8743D6-9850-4760-8A74-37706E42F2B4",
               "description": "Starter motor bolts",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -698,7 +698,7 @@
               "isFavorite": false
             },
             {
-              "id": "D0E1F2G3-H4I5-6J7K-8L9M-0N1O2P3Q4R5S",
+              "id": "8F9B4AB5-DE02-45D6-B46D-7B96E490162D",
               "description": "Oil pump mounting bolts",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -709,7 +709,7 @@
               "isFavorite": false
             },
             {
-              "id": "E1F2G3H4-I5J6-7K8L-9M0N-1O2P3Q4R5S6T",
+              "id": "ABAA432D-ABB6-443D-9A19-E6EB26B2BABF",
               "description": "Water pump mounting bolts",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -720,7 +720,7 @@
               "isFavorite": false
             },
             {
-              "id": "F2G3H4I5-J6K7-8L9M-0N1O-2P3Q4R5S6T7U",
+              "id": "3BC4BEBC-251E-4362-A8FD-7D092641A5A1",
               "description": "Cam chain tensioner cap",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -731,7 +731,7 @@
               "isFavorite": false
             },
             {
-              "id": "G3H4I5J6-K7L8-9M0N-1O2P-3Q4R5S6T7U8V",
+              "id": "DFC2D6A0-BBEC-4C34-AA33-A5D41B9B6EAA",
               "description": "Camshaft sprocket bolt",
               "torqueValue": 33,
               "unit": "ft-lb",
@@ -742,7 +742,7 @@
               "isFavorite": false
             },
             {
-              "id": "H4I5J6K7-L8M9-0N1O-2P3Q-4R5S6T7U8V9W",
+              "id": "EF81DF3D-5E12-491F-9DD6-121AF8996C24",
               "description": "Exhaust pipe nuts",
               "torqueValue": 17,
               "unit": "ft-lb",
@@ -753,7 +753,7 @@
               "isFavorite": false
             },
             {
-              "id": "I5J6K7L8-M9N0-1O2P-3Q4R-5S6T7U8V9W0X",
+              "id": "A6941285-21ED-42CC-89BA-3331CE56FB58",
               "description": "Muffler mounting nuts",
               "torqueValue": 18,
               "unit": "ft-lb",
@@ -764,7 +764,7 @@
               "isFavorite": false
             },
             {
-              "id": "J6K7L8M9-N0O1-2P3Q-4R5S-6T7U8V9W0X1Y",
+              "id": "EE738146-11F4-4A2E-96F9-8A17E28527AE",
               "description": "Engine mounting bolts",
               "torqueValue": 33,
               "unit": "ft-lb",
@@ -777,13 +777,13 @@
           ]
         },
         {
-          "id": "K7L8M9N0-O1P2-3Q4R-5S6T-7U8V9W0X1Y2Z",
+          "id": "8B691099-5BD7-47B8-BF27-EDFDAA9D6972",
           "name": "Cooling System",
           "category": "Other",
           "icon": "thermometer",
           "specs": [
             {
-              "id": "L8M9N0O1-P2Q3-4R5S-6T7U-8V9W0X1Y2Z3A",
+              "id": "E9D5F52D-B403-4A46-99BA-F122FC1B31C5",
               "description": "Radiator mounting bolts",
               "torqueValue": 17,
               "unit": "ft-lb",
@@ -794,7 +794,7 @@
               "isFavorite": false
             },
             {
-              "id": "M9N0O1P2-Q3R4-5S6T-7U8V-9W0X1Y2Z3A4B",
+              "id": "66DEE570-5CA9-48FC-9BFE-AA881DAFBF00",
               "description": "Thermostat cover bolts",
               "torqueValue": 7,
               "unit": "ft-lb",
@@ -805,7 +805,7 @@
               "isFavorite": false
             },
             {
-              "id": "N0O1P2Q3-R4S5-6T7U-8V9W-0X1Y2Z3A4B5C",
+              "id": "7A348938-C8AA-47AE-9D81-757CF8EF1875",
               "description": "Cooling fan bolts",
               "torqueValue": 6,
               "unit": "ft-lb",
@@ -818,13 +818,13 @@
           ]
         },
         {
-          "id": "E5F6G7H8-9I0J-1K2L-3M4N-5O6P7Q8R9S0T",
+          "id": "A2874CD9-C4B9-41F1-8008-4E5607432FB3",
           "name": "Brakes",
           "category": "Brakes",
           "icon": "brake.signal",
           "specs": [
             {
-              "id": "F6G7H8I9-0J1K-2L3M-4N5O-6P7Q8R9S0T1U",
+              "id": "496E1F15-0D19-4343-AB91-4EF395BDBD7F",
               "description": "Front brake caliper",
               "torqueValue": 28,
               "unit": "ft-lb",
@@ -835,7 +835,7 @@
               "isFavorite": false
             },
             {
-              "id": "G7H8I9J0-1K2L-3M4N-5O6P-7Q8R9S0T1U2V",
+              "id": "9905BC19-3FBF-4269-A724-5D69EB1059A0",
               "description": "Brake caliper housing bolt",
               "torqueValue": 16,
               "unit": "ft-lb",
@@ -846,7 +846,7 @@
               "isFavorite": false
             },
             {
-              "id": "H8I9J0K1-2L3M-4N5O-6P7Q-8R9S0T1U2V3W",
+              "id": "B1319295-F8AB-4CB8-B6C6-5EFBC56FC441",
               "description": "Brake pad mounting pin",
               "torqueValue": 12,
               "unit": "ft-lb",
@@ -859,13 +859,13 @@
           ]
         },
         {
-          "id": "I9J0K1L2-3M4N-5O6P-7Q8R-9S0T1U2V3W4X",
+          "id": "89F24FF6-73B9-4800-A9BE-5A60DEE78180",
           "name": "Drivetrain",
           "category": "Drivetrain",
           "icon": "gearshift.layout.sixspeed",
           "specs": [
             {
-              "id": "J0K1L2M3-4N5O-6P7Q-8R9S-0T1U2V3W4X5Y",
+              "id": "6FFE8258-7BD0-406B-B21F-A0FBBFAF2C82",
               "description": "Rear sprocket nuts",
               "torqueValue": 44,
               "unit": "ft-lb",
@@ -878,13 +878,13 @@
           ]
         },
         {
-          "id": "K1L2M3N4-5O6P-7Q8R-9S0T-1U2V3W4X5Y6Z",
+          "id": "B0259E01-0967-40F2-8980-5D74E94D5830",
           "name": "Suspension",
           "category": "Suspension",
           "icon": "car.side.rear.and.collision.and.car.side.front",
           "specs": [
             {
-              "id": "L2M3N4O5-6P7Q-8R9S-0T1U-2V3W4X5Y6Z7A",
+              "id": "9322000A-2361-4E8F-BD6B-AA5F4E1BA288",
               "description": "Swingarm pivot nut",
               "torqueValue": 74,
               "unit": "ft-lb",
@@ -895,7 +895,7 @@
               "isFavorite": false
             },
             {
-              "id": "M3N4O5P6-7Q8R-9S0T-1U2V-3W4X5Y6Z7A8B",
+              "id": "6C3BD4AF-E768-40AC-B7FF-CE706D7DB85E",
               "description": "Swingarm pivot bolt",
               "torqueValue": 11,
               "unit": "ft-lb",
@@ -906,7 +906,7 @@
               "isFavorite": false
             },
             {
-              "id": "O1P2Q3R4-S5T6-7U8V-9W0X-1Y2Z3A4B5C6D",
+              "id": "5C4DF513-736B-4341-8B4D-C349063B1E3F",
               "description": "Rear shock upper mount bolt",
               "torqueValue": 34,
               "unit": "ft-lb",
@@ -917,7 +917,7 @@
               "isFavorite": false
             },
             {
-              "id": "P2Q3R4S5-T6U7-8V9W-0X1Y-2Z3A4B5C6D7E",
+              "id": "4BB9C828-579C-4658-93D8-1F201A21C53A",
               "description": "Front fork leg bolts",
               "torqueValue": 17,
               "unit": "ft-lb",
@@ -928,7 +928,7 @@
               "isFavorite": false
             },
             {
-              "id": "Q3R4S5T6-U7V8-9W0X-1Y2Z-3A4B5C6D7E8F",
+              "id": "C6409DA2-590B-4D31-81F1-18B3CA82EC33",
               "description": "Front axle shaft",
               "torqueValue": 65,
               "unit": "ft-lb",
@@ -939,7 +939,7 @@
               "isFavorite": false
             },
             {
-              "id": "R4S5T6U7-V8W9-0X1Y-2Z3A-4B5C6D7E8F9G",
+              "id": "7F9ABF3A-5CD3-41A1-9D52-1C2AA18583FA",
               "description": "Steering stem head nut",
               "torqueValue": 58,
               "unit": "ft-lb",
@@ -950,7 +950,7 @@
               "isFavorite": false
             },
             {
-              "id": "S5T6U7V8-W9X0-1Y2Z-3A4B-5C6D7E8F9G0H",
+              "id": "7FBAC84F-1403-463B-915D-2C0F23F89251",
               "description": "Steering stem lock nut",
               "torqueValue": 58,
               "unit": "ft-lb",

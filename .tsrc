@@ -1,9 +1,22 @@
 # TorqueSpecs aliases
 
-alias tsbuild='cd ~/dev/TorqueSpecs && xcodebuild -project TorqueSpecs.xcodeproj -scheme TorqueSpecs -destination "platform=iOS,id=00008140-001C78800ADB001C" -allowProvisioningUpdates build'
+# Build to local build directory (not Xcode DerivedData)
+alias tsbuild='cd ~/dev/TorqueSpecs && xcodebuild -project TorqueSpecs.xcodeproj -scheme TorqueSpecs -configuration Debug -sdk iphoneos -derivedDataPath build CODE_SIGN_IDENTITY="Apple Development" DEVELOPMENT_TEAM="W9M7VJSGLK" build'
 
-alias tsdeploy='xcrun devicectl device install app --device 00008140-001C78800ADB001C ~/Library/Developer/Xcode/DerivedData/TorqueSpecs-*/Build/Products/Debug-iphoneos/TorqueSpecs.app'
+# Kill the app if running, then install (which replaces the existing app)
+alias tsdeploy='xcrun devicectl device process kill --device 00008140-001C78800ADB001C jlsimmons.TorqueSpecs 2>/dev/null || true; xcrun devicectl device install app --device 00008140-001C78800ADB001C ~/dev/TorqueSpecs/build/Build/Products/Debug-iphoneos/TorqueSpecs.app'
 
+# Launch the app
 alias tslaunch='xcrun devicectl device process launch --device 00008140-001C78800ADB001C jlsimmons.TorqueSpecs'
 
+# Build, deploy, and launch in one command
 alias tsgo='tsbuild && tsdeploy && tslaunch'
+
+# Quick rebuild without clean (faster for small changes)
+alias tsquick='cd ~/dev/TorqueSpecs && xcodebuild -project TorqueSpecs.xcodeproj -scheme TorqueSpecs -configuration Debug -sdk iphoneos -derivedDataPath build CODE_SIGN_IDENTITY="Apple Development" DEVELOPMENT_TEAM="W9M7VJSGLK" && tsdeploy && tslaunch'
+
+# Uninstall the app (clears all data)
+alias tsuninstall='xcrun devicectl device uninstall app --device 00008140-001C78800ADB001C jlsimmons.TorqueSpecs'
+
+# Fresh install: uninstall, build, deploy, launch
+alias tsfresh='tsuninstall; tsbuild && tsdeploy && tslaunch'
