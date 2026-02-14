@@ -267,6 +267,141 @@
           ]
         }
       ]
+    },
+    {
+      "id": "A1B2C3D4-5E6F-7A8B-9C0D-1E2F3A4B5C6D",
+      "make": "Suzuki",
+      "model": "GSX-R 600",
+      "year": 2004,
+      "color": "Blue/Green",
+      "imageURL": "https://loremflickr.com/400/300/suzuki,gsxr,sportbike",
+      "nickname": null,
+      "isFavorite": false,
+      "lastAccessed": null,
+      "components": [
+        {
+          "id": "B2C3D4E5-6F7A-8B9C-0D1E-2F3A4B5C6D7E",
+          "name": "Engine (599cc Inline-4)",
+          "category": "Engine",
+          "icon": "engine.combustion",
+          "specs": [
+            {
+              "id": "C4D5E6F7-8A9B-0C1D-2E3F-4A5B6C7D8E9F",
+              "description": "Oil drain plug",
+              "torqueValue": 17,
+              "unit": "ft-lb",
+              "additionalInfo": "Use new crush washer",
+              "sequence": null,
+              "notes": "23 Nm, M12 plug",
+              "tags": ["maintenance", "oil change"],
+              "isFavorite": true
+            }
+          ]
+        },
+        {
+          "id": "C3D4E5F6-7A8B-9C0D-1E2F-3A4B5C6D7E8F",
+          "name": "Wheels",
+          "category": "Wheels",
+          "icon": "tire",
+          "specs": [
+            {
+              "id": "D5E6F7A8-9B0C-1D2E-3F4A-5B6C7D8E9F0A",
+              "description": "Front axle nut",
+              "torqueValue": 73,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "Use cotter pin, loosen to nearest hole if needed",
+              "tags": ["wheels", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "E6F7A8B9-0C1D-2E3F-4A5B-6C7D8E9F0A1B",
+              "description": "Rear axle nut",
+              "torqueValue": 73,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "Use cotter pin, loosen to nearest hole if needed",
+              "tags": ["wheels", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "F7A8B9C0-1D2E-3F4A-5B6C-7D8E9F0A1B2C",
+              "description": "Axle pinch bolts",
+              "torqueValue": 17,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "Front fork pinch bolts",
+              "tags": ["wheels"],
+              "isFavorite": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4E5F6A7-8B9C-0D1E-2F3A-4B5C6D7E8F9A",
+      "make": "Triumph",
+      "model": "Tiger Sport 660",
+      "year": 2022,
+      "color": "Graphite",
+      "imageURL": "https://loremflickr.com/400/300/triumph,tiger,motorcycle",
+      "nickname": null,
+      "isFavorite": false,
+      "lastAccessed": null,
+      "components": [
+        {
+          "id": "E5F6A7B8-9C0D-1E2F-3A4B-5C6D7E8F9A0B",
+          "name": "Engine (660cc Triple)",
+          "category": "Engine",
+          "icon": "engine.combustion",
+          "specs": [
+            {
+              "id": "A8B9C0D1-2E3F-4A5B-6C7D-8E9F0A1B2C3D",
+              "description": "Oil drain plug",
+              "torqueValue": 18,
+              "unit": "ft-lb",
+              "additionalInfo": "Use new sealing washer",
+              "sequence": null,
+              "notes": "25 Nm, standard Triumph spec",
+              "tags": ["maintenance", "oil change"],
+              "isFavorite": true
+            }
+          ]
+        },
+        {
+          "id": "F6A7B8C9-0D1E-2F3A-4B5C-6D7E8F9A0B1C",
+          "name": "Wheels",
+          "category": "Wheels",
+          "icon": "tire",
+          "specs": [
+            {
+              "id": "B9C0D1E2-3F4A-5B6C-7D8E-9F0A1B2C3D4E",
+              "description": "Front axle nut",
+              "torqueValue": 44,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "60 Nm, check alignment",
+              "tags": ["wheels", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "C0D1E2F3-4A5B-6C7D-8E9F-0A1B2C3D4E5F",
+              "description": "Rear axle nut",
+              "torqueValue": 63,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "85 Nm, check chain tension after tightening",
+              "tags": ["wheels", "critical"],
+              "isFavorite": false
+            }
+          ]
+        }
+      ]
     }
   ],
   "metadata": {
