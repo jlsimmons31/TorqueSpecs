@@ -1,0 +1,98 @@
+{
+  "vehicles": [
+    {
+      "id": "A5B3C1D2-E4F5-4A6B-8C7D-9E0F1A2B3C4D",
+      "make": "Toyota",
+      "model": "4Runner",
+      "year": 2015,
+      "nickname": "Daily Driver",
+      "isFavorite": true,
+      "lastAccessed": "2026-02-14T10:30:00Z",
+      "components": [
+        {
+          "id": "E1F2A3B4-C5D6-4E7F-8A9B-0C1D2E3F4A5B",
+          "name": "Engine",
+          "category": "Engine",
+          "icon": "engine.combustion",
+          "specs": [
+            {
+              "id": "F1A2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C",
+              "description": "Oil drain plug",
+              "torqueValue": 30,
+              "unit": "ft-lb",
+              "additionalInfo": "Use new crush washer",
+              "sequence": null,
+              "notes": "M14 x 1.5 thread pitch",
+              "tags": ["maintenance", "oil change"],
+              "isFavorite": false
+            },
+            {
+              "id": "A2B3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D",
+              "description": "Oil filter",
+              "torqueValue": 18,
+              "unit": "ft-lb",
+              "additionalInfo": "Hand-tighten plus 3/4 turn",
+              "sequence": null,
+              "notes": null,
+              "tags": ["maintenance", "oil change"],
+              "isFavorite": false
+            },
+            {
+              "id": "B3C4D5E6-F7A8-4B9C-0D1E-2F3A4B5C6D7E",
+              "description": "Cylinder head bolts",
+              "torqueValue": 22,
+              "unit": "ft-lb",
+              "additionalInfo": "Then +90° turn",
+              "sequence": "Start from center, spiral outward in stages: 1) 22 ft-lb 2) +90° turn",
+              "notes": "Use new bolts only. TTY bolts - do not reuse",
+              "tags": ["critical", "head"],
+              "isFavorite": true
+            }
+          ]
+        },
+        {
+          "id": "C4D5E6F7-A8B9-4C0D-1E2F-3A4B5C6D7E8F",
+          "name": "Wheels",
+          "category": "Wheels",
+          "icon": "tire",
+          "specs": [
+            {
+              "id": "D5E6F7A8-B9C0-4D1E-2F3A-4B5C6D7E8F9A",
+              "description": "Wheel lug nuts",
+              "torqueValue": 83,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": "Tighten in star pattern",
+              "notes": "Re-torque after 50 miles of driving",
+              "tags": ["wheels", "critical"],
+              "isFavorite": true
+            }
+          ]
+        },
+        {
+          "id": "E6F7A8B9-C0D1-4E2F-3A4B-5C6D7E8F9A0B",
+          "name": "Suspension",
+          "category": "Suspension",
+          "icon": "car.side.rear.and.collision.and.car.side.front",
+          "specs": [
+            {
+              "id": "F7A8B9C0-D1E2-4F3A-4B5C-6D7E8F9A0B1C",
+              "description": "Front lower control arm bolts",
+              "torqueValue": 148,
+              "unit": "ft-lb",
+              "additionalInfo": "Torque at ride height only",
+              "sequence": null,
+              "notes": "Use thread locker (blue)",
+              "tags": ["suspension", "critical"],
+              "isFavorite": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "lastModified": "2026-02-14T10:30:00Z"
+  }
+}
