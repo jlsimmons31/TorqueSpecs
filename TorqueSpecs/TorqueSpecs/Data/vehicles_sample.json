@@ -597,6 +597,223 @@
               "notes": "11 Nm, check gap before install",
               "tags": ["maintenance", "ignition"],
               "isFavorite": false
+            },
+            {
+              "id": "U1V2W3X4-Y5Z6-7A8B-9C0D-1E2F3G4H5I6J",
+              "description": "Cylinder head bolts",
+              "torqueValue": 45,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": "Tighten in sequence",
+              "notes": "62 Nm, critical torque sequence required",
+              "tags": ["engine", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "V2W3X4Y5-Z6A7-8B9C-0D1E-2F3G4H5I6J7K",
+              "description": "Camshaft cap bolts",
+              "torqueValue": 9,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": "Tighten in sequence",
+              "notes": "12 Nm, 1.2 kgf-m",
+              "tags": ["engine", "valve train"],
+              "isFavorite": false
+            },
+            {
+              "id": "W3X4Y5Z6-A7B8-9C0D-1E2F-3G4H5I6J7K8L",
+              "description": "Clutch hub nut",
+              "torqueValue": 94,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "130 Nm, M18, critical",
+              "tags": ["clutch", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "X4Y5Z6A7-B8C9-0D1E-2F3G-4H5I6J7K8L9M",
+              "description": "Clutch cover bolts",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm",
+              "tags": ["clutch"],
+              "isFavorite": false
+            },
+            {
+              "id": "Y5Z6A7B8-C9D0-1E2F-3G4H-5I6J7K8L9M0N",
+              "description": "Clutch spring bolts",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm",
+              "tags": ["clutch"],
+              "isFavorite": false
+            },
+            {
+              "id": "Z6A7B8C9-D0E1-2F3G-4H5I-6J7K8L9M0N1O",
+              "description": "Oil filter",
+              "torqueValue": 13,
+              "unit": "ft-lb",
+              "additionalInfo": "Hand-tighten then 3/4 turn",
+              "sequence": null,
+              "notes": "17 Nm",
+              "tags": ["maintenance", "oil change"],
+              "isFavorite": true
+            },
+            {
+              "id": "A7B8C9D0-E1F2-3G4H-5I6J-7K8L9M0N1O2P",
+              "description": "Generator cover bolts",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm",
+              "tags": ["engine", "electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "B8C9D0E1-F2G3-4H5I-6J7K-8L9M0N1O2P3Q",
+              "description": "Stator coil bolts",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm",
+              "tags": ["electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "C9D0E1F2-G3H4-5I6J-7K8L-9M0N1O2P3Q4R",
+              "description": "Starter motor bolts",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm",
+              "tags": ["electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "D0E1F2G3-H4I5-6J7K-8L9M-0N1O2P3Q4R5S",
+              "description": "Oil pump mounting bolts",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm",
+              "tags": ["oil system"],
+              "isFavorite": false
+            },
+            {
+              "id": "E1F2G3H4-I5J6-7K8L-9M0N-1O2P3Q4R5S6T",
+              "description": "Water pump mounting bolts",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm",
+              "tags": ["cooling"],
+              "isFavorite": false
+            },
+            {
+              "id": "F2G3H4I5-J6K7-8L9M-0N1O-2P3Q4R5S6T7U",
+              "description": "Cam chain tensioner cap",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm",
+              "tags": ["timing"],
+              "isFavorite": false
+            },
+            {
+              "id": "G3H4I5J6-K7L8-9M0N-1O2P-3Q4R5S6T7U8V",
+              "description": "Camshaft sprocket bolt",
+              "torqueValue": 33,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "44 Nm, M10",
+              "tags": ["timing", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "H4I5J6K7-L8M9-0N1O-2P3Q-4R5S6T7U8V9W",
+              "description": "Exhaust pipe nuts",
+              "torqueValue": 17,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "23 Nm",
+              "tags": ["exhaust"],
+              "isFavorite": false
+            },
+            {
+              "id": "I5J6K7L8-M9N0-1O2P-3Q4R-5S6T7U8V9W0X",
+              "description": "Muffler mounting nuts",
+              "torqueValue": 18,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "25 Nm",
+              "tags": ["exhaust"],
+              "isFavorite": false
+            },
+            {
+              "id": "J6K7L8M9-N0O1-2P3Q-4R5S-6T7U8V9W0X1Y",
+              "description": "Engine mounting bolts",
+              "torqueValue": 33,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "45 Nm, M8/M12",
+              "tags": ["engine", "critical"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "K7L8M9N0-O1P2-3Q4R-5S6T-7U8V9W0X1Y2Z",
+          "name": "Cooling System",
+          "category": "Other",
+          "icon": "thermometer",
+          "specs": [
+            {
+              "id": "L8M9N0O1-P2Q3-4R5S-6T7U-8V9W0X1Y2Z3A",
+              "description": "Radiator mounting bolts",
+              "torqueValue": 17,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "23 Nm",
+              "tags": ["cooling"],
+              "isFavorite": false
+            },
+            {
+              "id": "M9N0O1P2-Q3R4-5S6T-7U8V-9W0X1Y2Z3A4B",
+              "description": "Thermostat cover bolts",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm",
+              "tags": ["cooling"],
+              "isFavorite": false
+            },
+            {
+              "id": "N0O1P2Q3-R4S5-6T7U-8V9W-0X1Y2Z3A4B5C",
+              "description": "Cooling fan bolts",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm",
+              "tags": ["cooling"],
+              "isFavorite": false
             }
           ]
         },
@@ -685,6 +902,61 @@
               "additionalInfo": null,
               "sequence": null,
               "notes": "15 Nm",
+              "tags": ["suspension"],
+              "isFavorite": false
+            },
+            {
+              "id": "O1P2Q3R4-S5T6-7U8V-9W0X-1Y2Z3A4B5C6D",
+              "description": "Rear shock upper mount bolt",
+              "torqueValue": 34,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "47 Nm",
+              "tags": ["suspension"],
+              "isFavorite": false
+            },
+            {
+              "id": "P2Q3R4S5-T6U7-8V9W-0X1Y-2Z3A4B5C6D7E",
+              "description": "Front fork leg bolts",
+              "torqueValue": 17,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "23 Nm",
+              "tags": ["suspension"],
+              "isFavorite": false
+            },
+            {
+              "id": "Q3R4S5T6-U7V8-9W0X-1Y2Z-3A4B5C6D7E8F",
+              "description": "Front axle shaft",
+              "torqueValue": 65,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "90 Nm",
+              "tags": ["suspension", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "R4S5T6U7-V8W9-0X1Y-2Z3A-4B5C6D7E8F9G",
+              "description": "Steering stem head nut",
+              "torqueValue": 58,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "80 Nm, steering head bearing preload",
+              "tags": ["suspension", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "S5T6U7V8-W9X0-1Y2Z-3A4B-5C6D7E8F9G0H",
+              "description": "Steering stem lock nut",
+              "torqueValue": 58,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "80 Nm",
               "tags": ["suspension"],
               "isFavorite": false
             }
