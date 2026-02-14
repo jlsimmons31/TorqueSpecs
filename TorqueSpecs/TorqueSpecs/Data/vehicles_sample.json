@@ -214,6 +214,157 @@
               "notes": "NGK LMAR8C-9 or equivalent",
               "tags": ["maintenance", "ignition"],
               "isFavorite": false
+            },
+            {
+              "id": "E7F8A9B0-C1D2-4E3F-4A5B-6C7D8E9F0A1B",
+              "description": "Clutch cover bolts",
+              "torqueValue": 9,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "12 Nm, M6 fasteners",
+              "tags": ["engine", "clutch"],
+              "isFavorite": false
+            },
+            {
+              "id": "F8A9B0C1-D2E3-4F4A-5B6C-7D8E9F0A1B2C",
+              "description": "Inner clutch basket nut",
+              "torqueValue": 88,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "120 Nm, critical fastener",
+              "tags": ["engine", "clutch", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "A1B2C3D4-E5F6-7G8H-9I0J-1K2L3M4N5O6P",
+              "description": "Ignition cover screws",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm, M5 screws",
+              "tags": ["engine", "electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "B2C3D4E5-F6G7-8H9I-0J1K-2L3M4N5O6P7Q",
+              "description": "Ignition cover generator screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "9 Nm, M6 screws",
+              "tags": ["engine", "electrical"],
+              "isFavorite": false
+            },
+            {
+              "id": "C3D4E5F6-G7H8-9I0J-1K2L-3M4N5O6P7Q8R",
+              "description": "Timing chain tensioner screw",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "9 Nm, M6",
+              "tags": ["engine", "timing"],
+              "isFavorite": false
+            },
+            {
+              "id": "D4E5F6G7-H8I9-0J1K-2L3M-4N5O6P7Q8R9S",
+              "description": "Cylinder head cover",
+              "torqueValue": 8,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "11 Nm, M6 bolts",
+              "tags": ["engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "E5F6G7H8-I9J0-1K2L-3M4N-5O6P7Q8R9S0T",
+              "description": "Water pump drain plug",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm, M6",
+              "tags": ["cooling", "maintenance"],
+              "isFavorite": false
+            },
+            {
+              "id": "F6G7H8I9-J0K1-2L3M-4N5O-6P7Q8R9S0T1U",
+              "description": "Clutch slave cylinder screws",
+              "torqueValue": 6,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "8 Nm, M6",
+              "tags": ["clutch"],
+              "isFavorite": false
+            },
+            {
+              "id": "G7H8I9J0-K1L2-3M4N-5O6P-7Q8R9S0T1U2V",
+              "description": "Clutch spring plate screws",
+              "torqueValue": 9,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "12 Nm, M6",
+              "tags": ["clutch"],
+              "isFavorite": false
+            },
+            {
+              "id": "H8I9J0K1-L2M3-4N5O-6P7Q-8R9S0T1U2V3W",
+              "description": "Starter motor screws",
+              "torqueValue": 11,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "15 Nm, M8",
+              "tags": ["electrical", "engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "I9J0K1L2-M3N4-5O6P-7Q8R-9S0T1U2V3W4X",
+              "description": "Engine case screws",
+              "torqueValue": 7,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "10 Nm, M6",
+              "tags": ["engine"],
+              "isFavorite": false
+            },
+            {
+              "id": "J0K1L2M3-N4O5-6P7Q-8R9S-0T1U2V3W4X5Y",
+              "description": "Camshaft bearing bridge screws",
+              "torqueValue": 8,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "11 Nm, M6, critical for valve train",
+              "tags": ["engine", "valve train", "critical"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "A9B0C1D2-E3F4-4A5B-6C7D-8E9F0A1B2C3D",
+          "name": "Brakes",
+          "category": "Brakes",
+          "icon": "brake.signal",
+          "specs": [
+            {
+              "id": "B0C1D2E3-F4A5-6B7C-8D9E-0F1A2B3C4D5E",
+              "description": "Front brake caliper bolts",
+              "torqueValue": 33,
+              "unit": "ft-lb",
+              "additionalInfo": "Use Loctite 243",
+              "sequence": null,
+              "notes": "45 Nm, M10x1.25",
+              "tags": ["brakes", "critical"],
+              "isFavorite": false
             }
           ]
         },
@@ -295,6 +446,107 @@
               "notes": "23 Nm, M12 plug",
               "tags": ["maintenance", "oil change"],
               "isFavorite": true
+            },
+            {
+              "id": "D4E5F6G7-8H9I-0J1K-2L3M-4N5O6P7Q8R9S",
+              "description": "Spark plugs",
+              "torqueValue": 8,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "11 Nm, check gap before install",
+              "tags": ["maintenance", "ignition"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "E5F6G7H8-9I0J-1K2L-3M4N-5O6P7Q8R9S0T",
+          "name": "Brakes",
+          "category": "Brakes",
+          "icon": "brake.signal",
+          "specs": [
+            {
+              "id": "F6G7H8I9-0J1K-2L3M-4N5O-6P7Q8R9S0T1U",
+              "description": "Front brake caliper",
+              "torqueValue": 28,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "38 Nm",
+              "tags": ["brakes", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "G7H8I9J0-1K2L-3M4N-5O6P-7Q8R9S0T1U2V",
+              "description": "Brake caliper housing bolt",
+              "torqueValue": 16,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "22 Nm",
+              "tags": ["brakes"],
+              "isFavorite": false
+            },
+            {
+              "id": "H8I9J0K1-2L3M-4N5O-6P7Q-8R9S0T1U2V3W",
+              "description": "Brake pad mounting pin",
+              "torqueValue": 12,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "16 Nm",
+              "tags": ["brakes"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "I9J0K1L2-3M4N-5O6P-7Q8R-9S0T1U2V3W4X",
+          "name": "Drivetrain",
+          "category": "Drivetrain",
+          "icon": "gearshift.layout.sixspeed",
+          "specs": [
+            {
+              "id": "J0K1L2M3-4N5O-6P7Q-8R9S-0T1U2V3W4X5Y",
+              "description": "Rear sprocket nuts",
+              "torqueValue": 44,
+              "unit": "ft-lb",
+              "additionalInfo": "Corrected spec per service bulletin",
+              "sequence": null,
+              "notes": "60 Nm, NOT 67.5 ft-lb per manual error",
+              "tags": ["drivetrain", "critical"],
+              "isFavorite": false
+            }
+          ]
+        },
+        {
+          "id": "K1L2M3N4-5O6P-7Q8R-9S0T-1U2V3W4X5Y6Z",
+          "name": "Suspension",
+          "category": "Suspension",
+          "icon": "car.side.rear.and.collision.and.car.side.front",
+          "specs": [
+            {
+              "id": "L2M3N4O5-6P7Q-8R9S-0T1U-2V3W4X5Y6Z7A",
+              "description": "Swingarm pivot nut",
+              "torqueValue": 74,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "100 Nm, critical for handling",
+              "tags": ["suspension", "critical"],
+              "isFavorite": false
+            },
+            {
+              "id": "M3N4O5P6-7Q8R-9S0T-1U2V-3W4X5Y6Z7A8B",
+              "description": "Swingarm pivot bolt",
+              "torqueValue": 11,
+              "unit": "ft-lb",
+              "additionalInfo": null,
+              "sequence": null,
+              "notes": "15 Nm",
+              "tags": ["suspension"],
+              "isFavorite": false
             }
           ]
         },
