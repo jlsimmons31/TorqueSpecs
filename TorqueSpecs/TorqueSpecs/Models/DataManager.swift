@@ -210,60 +210,21 @@ class DataManager: ObservableObject {
     // MARK: - Sample Data
 
     private func createSampleData() {
-        // Create a sample vehicle with common torque specs
-        let sampleSpecs = [
-            TorqueSpec(
-                description: "Oil drain plug",
-                torqueValue: 30,
-                unit: .ftLb,
-                additionalInfo: "Use new crush washer",
-                tags: ["maintenance", "oil change"]
-            ),
-            TorqueSpec(
-                description: "Oil filter",
-                torqueValue: 18,
-                unit: .ftLb,
-                additionalInfo: "Hand-tighten plus 3/4 turn",
-                tags: ["maintenance", "oil change"]
-            )
-        ]
+        // Load sample data from JSON file in bundle
+        guard let url = Bundle.main.url(forResource: "vehicles_sample", withExtension: "json") else {
+            print("⚠️ Could not find vehicles_sample.json in bundle")
+            return
+        }
 
-        let engineComponent = Component(
-            name: "Engine",
-            category: .engine,
-            icon: "engine.combustion",
-            specs: sampleSpecs
-        )
-
-        let wheelSpecs = [
-            TorqueSpec(
-                description: "Wheel lug nuts",
-                torqueValue: 80,
-                unit: .ftLb,
-                sequence: "Tighten in star pattern",
-                notes: "Re-torque after 50 miles",
-                tags: ["wheels", "critical"],
-                isFavorite: true
-            )
-        ]
-
-        let wheelsComponent = Component(
-            name: "Wheels",
-            category: .wheels,
-            icon: "tire",
-            specs: wheelSpecs
-        )
-
-        let sampleVehicle = Vehicle(
-            make: "Sample",
-            model: "Vehicle",
-            year: 2020,
-            nickname: "Example Car",
-            isFavorite: true,
-            components: [engineComponent, wheelsComponent]
-        )
-
-        vehicleData.vehicles.append(sampleVehicle)
-        print("✅ Created sample data")
+        do {
+            let data = try Data(contentsOf: url)
+            let decoder = JSONDecoder()
+            decoder.dateDecodingStrategy = .iso8601
+            let loadedData = try decoder.decode(VehicleData.self, from: data)
+            self.vehicleData = loadedData
+            print("✅ Loaded sample data from bundle: \(loadedData.vehicles.count) vehicles")
+        } catch {
+            print("❌ Failed to load sample data: \(error.localizedDescription)")
+        }
     }
 }

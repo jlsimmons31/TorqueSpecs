@@ -1,0 +1,9 @@
+# TorqueSpecs aliases
+
+alias tsbuild='cd ~/dev/TorqueSpecs && xcodebuild -project TorqueSpecs.xcodeproj -scheme TorqueSpecs -destination "platform=iOS,id=00008140-001C78800ADB001C" -allowProvisioningUpdates build'
+
+alias tsdeploy='xcrun devicectl device install app --device 00008140-001C78800ADB001C ~/Library/Developer/Xcode/DerivedData/TorqueSpecs-*/Build/Products/Debug-iphoneos/TorqueSpecs.app'
+
+alias tslaunch='xcrun devicectl device process launch --device 00008140-001C78800ADB001C jlsimmons.TorqueSpecs'
+
+alias tsgo='tsbuild && tsdeploy && tslaunch'
